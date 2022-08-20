@@ -1,5 +1,3 @@
-# Git HTML Extract
-
 ***Git HTML Extract with this plug-in can read and modify the docx file header, footer, table, and paragraph.***
 
 
